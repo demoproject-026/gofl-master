@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="page_title">Golf Master 168 — พรีเมียมอุปกรณ์กอล์ฟ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="image/logo/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <!-- Mobile-only top black bar -->
+    <div class="pre-header">
+      <a href="#home" class="logo-link-mobile">
+        <img src="image/logo/logo.jpg" alt="Golf Master 168 Logo" class="logo-img">
+        <div class="logo-text">Golf<span>Master 168</span></div>
+      </a>
+      <button id="lang-toggle-mobile">EN</button>
+    </div>
+    <div class="top-bar">
+      <a href="#home" class="logo-link">
+        <img src="image/logo/logo.jpg" alt="Golf Master 168 Logo" class="logo-img">
+        <div class="logo-text">Golf<span>Master 168</span></div>
+      </a>
+      <div class="search-container">
+        <input type="search" id="search-input" data-i18n-placeholder="search_placeholder">
+        <button aria-label="Search"><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-actions">
+        <a href="#" class="header-icon-btn" aria-label="Login"><i class="fas fa-user"></i></a>
+        <a href="#" class="header-icon-btn" aria-label="Shopping Cart"><i class="fas fa-shopping-bag"></i></a>
+        <!-- Language toggle button is back in its original desktop position -->
+        <button id="lang-toggle">EN</button>
+      </div>
+    </div>
+    <nav class="bottom-bar">
+      <div class="bottom-bar-links">
+        <div class="categories-menu" id="categories-menu">
+          <div class="categories-btn" id="categories-btn">
+            <i class="fas fa-bars"></i>
+            <span class="category-text-wrapper" data-i18n="footer_ourproducts">หมวดหมู่</span>
+            <!-- Arrow is now a direct child for easier styling -->
+            <i class="fas fa-chevron-down category-arrow"></i>
+          </div>
+          <div class="dropdown-content" id="categories-dropdown">
+            <a href="#"><i class="fas fa-bullseye"></i><span data-i18n="footer_prod_drivers">ไดรเวอร์</span></a>
+            <a href="#"><i class="fas fa-layer-group"></i><span data-i18n="footer_prod_irons">ชุดเหล็ก</span></a>
+            <a href="#"><i class="fas fa-shopping-bag"></i><span data-i18n="footer_prod_bags">ถุงกอล์ฟ</span></a>
+            <a href="#"><i class="fas fa-puzzle-piece"></i><span data-i18n="footer_prod_acc">อุปกรณ์เสริม</span></a>
+          </div>
+        </div>
+        <div class="main-nav-links">
+          <a href="#home">
+            <i class="fas fa-home"></i>
+            <span data-i18n="home">หน้าแรก</span>
+          </a>
+          <a href="#products">
+            <i class="fas fa-store"></i>
+            <span data-i18n="products">สินค้า</span>
+          </a>
+          <a href="#about">
+            <i class="fas fa-users"></i>
+            <span data-i18n="about">เกี่ยวกับเรา</span>
+          </a>
+          <a href="#contact">
+            <i class="fas fa-envelope"></i>
+            <span data-i18n="contact">ติดต่อ</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero-container" id="home">
+    <div class="hero">
+      <!-- Slides will be injected here by JavaScript -->
+      <div class="slides"></div>
+
+      <!-- Content on top of the slides -->
+      <div class="hero-content">
+        <h1 data-i18n="hero_title">อุปกรณ์กอล์ฟระดับพรีเมียม</h1>
+        <p data-i18n="hero_sub">สัมผัสคุณภาพและความหรูหราทุกการสวิง</p>
+        <button class="cta" data-i18n="shop_now">เลือกซื้อเลย</button>
+      </div>
+
+      <!-- Slider Navigation Dots -->
+      <div class="slider-nav">
+        <!-- Dots will be injected here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h2 data-i18n="featured" class="reveal">สินค้าแนะนำ</h2>
+    <div class="product-grid reveal">
+      <!-- สินค้าชิ้นที่ 1 (จาก 0.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/0.jpg" alt="October Promotion Set" />
+        <div class="card-content">
+          <h3 data-i18n="prod_0_name">October Promotion Set</h3>
+          <p data-i18n="prod_0_desc">โปรโมชั่นสุดคุ้ม! จัดเซ็ตราคาพิเศษ ฟรีค่าประกอบ</p>
+          <!-- No price for promo banner -->
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 2 (จาก 1.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/1.jpg" alt="Set Wedge Red (OCT-GM-001)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_1_name">Set Wedge Red (OCT-GM-001)</h3>
+          <p data-i18n="prod_1_desc">ก้าน Dynamic Gold Wedge 115S พร้อมกริพ Golf Pride MCC สีแดง/ดำ/ขาว/ทอง</p>
+          <div class="price-container">
+            <span class="original-price">฿3,800</span>
+            <span class="sale-price">฿2,600</span>
+            <span class="discount-badge">-32%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 3 (จาก 2.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/2.jpg" alt="Set Wedge Blue (OCT-GM-002)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_2_name">Set Wedge Blue (OCT-GM-002)</h3>
+          <p data-i18n="prod_2_desc">ก้าน Dynamic Gold Wedge 115S พร้อมกริพ Golf Pride MCC สีน้ำเงิน/ดำ/ขาว/เงิน</p>
+          <div class="price-container">
+            <span class="original-price">฿3,800</span>
+            <span class="sale-price">฿2,600</span>
+            <span class="discount-badge">-32%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 4 (จาก 3.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/3.jpg" alt="Set Wedge Tour Issue (OCT-GM-003)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_3_name">Set Wedge Tour Issue (OCT-GM-003)</h3>
+          <p data-i18n="prod_3_desc">ก้าน Dynamic Gold "Tour Issue" Wedge 115S พร้อมกริพ Golf Pride MCC สีเขียว/เหลือง</p>
+          <div class="price-container">
+            <span class="original-price">฿13,200</span>
+            <span class="sale-price">฿9,300</span>
+            <span class="discount-badge">-30%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 5 (จาก 4.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/4.jpg" alt="Set Driver Fujikura Ventus (OCT-GM-004)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_4_name">Set Driver Fujikura Ventus (OCT-GM-004)</h3>
+          <p data-i18n="prod_4_desc">ก้าน Fujikura Ventus TR Red 6X พร้อมกริพ Golf Pride Tour Velvet 360 STD</p>
+          <div class="price-container">
+            <span class="original-price">฿13,500</span>
+            <span class="sale-price">฿9,600</span>
+            <span class="discount-badge">-29%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 6 (จาก 5.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/5.jpg" alt="Set Driver KBS Max (OCT-GM-005)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_5_name">Set Driver KBS Max (OCT-GM-005)</h3>
+          <p data-i18n="prod_5_desc">ก้าน KBS Max HL 40R2 พร้อมกริพ Golf Pride MCC Red/Black STD</p>
+          <div class="price-container">
+            <span class="original-price">฿9,300</span>
+            <span class="sale-price">฿6,975</span>
+            <span class="discount-badge">-25%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 7 (จาก 6.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/6.jpg" alt="Set Blue Slayer (OCT-GM-006)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_6_name">Set Blue Slayer (OCT-GM-006)</h3>
+          <p data-i18n="prod_6_desc">ก้าน Dynamic Gold "Tour Issue" 128G Wedge S พร้อมกริพ Golf Pride MCC Light Blue STD</p>
+          <div class="price-container">
+            <span class="original-price">฿13,200</span>
+            <span class="sale-price">฿9,300</span>
+            <span class="discount-badge">-30%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 8 (จาก 7.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/7.jpg" alt="Set James Bond (OCT-GM-007)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_7_name">Set James Bond (OCT-GM-007)</h3>
+          <p data-i18n="prod_7_desc">ก้าน Project X 5.5 Black Out Edition พร้อมกริพ Golf Pride Tour Velvet 360 STD</p>
+          <div class="price-container">
+            <span class="original-price">฿27,600</span>
+            <span class="sale-price">฿19,900</span>
+            <span class="discount-badge">-28%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 9 (จาก 8.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/8.jpg" alt="Set Putter Fire Red (OCT-GM-008)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_8_name">Set Putter Fire Red (OCT-GM-008)</h3>
+          <p data-i18n="prod_8_desc">ก้าน BGT Stability Fire Red Edition พร้อมกริพ Golf Pride Reverse Taper</p>
+          <div class="price-container">
+            <span class="original-price">฿13,200</span>
+            <span class="sale-price">฿9,900</span>
+            <span class="discount-badge">-25%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 10 (จาก 9.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/9.jpg" alt="Set Driver Tensei 60X (OCT-GM-009)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_9_name">Set Driver Tensei 60X (OCT-GM-009)</h3>
+          <p data-i18n="prod_9_desc">ก้าน Mitsubishi Tensei 1K Blue 60-X พร้อมกริพ Golf Pride 360 Tour Velvet STD</p>
+          <div class="price-container">
+            <span class="original-price">฿19,500</span>
+            <span class="sale-price">฿14,650</span>
+            <span class="discount-badge">-25%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+      <!-- สินค้าชิ้นที่ 11 (จาก 10.jpg) -->
+      <div class="card">
+        <img src="image/golf-stick/10.jpg" alt="Set Masters Putter (OCT-GM-010)" />
+        <div class="card-content">
+          <h3 data-i18n="prod_10_name">Set Masters Putter (OCT-GM-010)</h3>
+          <p data-i18n="prod_10_desc">ก้าน BGT Stability Limited Edition Masters Tournament พร้อมกริพ Golf Pride Reverse Taper</p>
+          <div class="price-container">
+            <span class="original-price">฿21,200</span>
+            <span class="sale-price">฿15,900</span>
+            <span class="discount-badge">-25%</span>
+          </div>
+          <button class="details-btn" data-i18n="view_detail">ดูรายละเอียด</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="section-header reveal">
+      <a href="https://www.youtube.com/@GolfMaster168" target="_blank" rel="noopener noreferrer" class="section-title-link">
+        <i class="fab fa-youtube"></i>
+        <span class="section-title-text">Golf Master 168</span>
+      </a>
+      <a href="https://www.youtube.com/@GolfMaster168" target="_blank" rel="noopener noreferrer" class="view-all-btn">
+        <span data-i18n="view_all">ดูทั้งหมด</span>
+        <i class="fas fa-chevron-right"></i>
+      </a>
+    </div>
+    <div class="video-slider-container reveal">
+      <div class="video-grid">
+        <div class="video-wrapper">
+          <!-- วางโค้ด embed จาก YouTube ที่นี่ -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/8Zhji_pGvUY?si=itwQHeQhFnaNc7Yj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-wrapper">
+          <!-- วางโค้ด embed จาก YouTube ที่นี่ -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/vM0llD_Y30k?si=iwWheUHE0-bkt3QT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-wrapper">
+          <!-- วางโค้ด embed จาก YouTube ที่นี่ -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/yY5-uVtS_gI?si=xyu2zzIIvDLFjgXR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-wrapper">
+          <!-- วางโค้ด embed จาก YouTube ที่นี่ -->
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/4akg5AdvVBE?si=B9BiH3lg9uADyUvZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+      <button class="video-slider-btn prev" aria-label="Previous video">&#10094;</button>
+      <button class="video-slider-btn next" aria-label="Next video">&#10095;</button>
+    </div>
+  </section>
+
+  <footer class="main-footer" id="contact">
+    <div class="footer-content" >
+      <div class="footer-section about">
+        <div class="footer-logo-container">
+          <img src="image/logo/logo.jpg" alt="Golf Master 168 Logo" class="footer-logo-img">
+          <h3 data-i18n="footer_brand">Golf Master 168</h3>
+        </div>
+        <p data-i18n="footer_desc">อยากเก่ง อยากไกล จัดให้ที่ Palm Golf Master 168 อุปกรณ์กอล์ฟพรีเมียมสำหรับทุกวงสวิง สัมผัสคุณภาพและความหรูหรา</p>
+      </div>
+      <div class="footer-section links">
+        <h3 data-i18n="footer_quicklinks">ลิงก์ด่วน</h3>
+        <ul>
+          <li><a href="#home" data-i18n="home">หน้าแรก</a></li>
+          <li><a href="#products" data-i18n="products">สินค้า</a></li>
+          <li><a href="#about" data-i18n="about">เกี่ยวกับเรา</a></li>
+          <li><a href="#contact" data-i18n="contact">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div class="footer-section products-links">
+        <h3 data-i18n="footer_ourproducts">สินค้าของเรา</h3>
+        <ul>
+          <li><a href="#" data-i18n="footer_prod_drivers">ไดรเวอร์</a></li>
+          <li><a href="#" data-i18n="footer_prod_irons">ชุดเหล็ก</a></li>
+          <li><a href="#" data-i18n="footer_prod_bags">ถุงกอล์ฟ</a></li>
+          <li><a href="#" data-i18n="footer_prod_acc">อุปกรณ์เสริม</a></li>
+        </ul>
+      </div>
+      <div class="footer-section social">
+        <h3 data-i18n="footer_follow">ติดต่อเรา</h3>
+        <p data-i18n="footer_addr">6, 168 ซอย ลาดพร้าว 25 จันทรเกษม จตุจักร กรุงเทพมหานคร 10900</p>
+        <a href="mailto:info@golfmaster168.com" class="footer-contact-link" data-i18n="footer_email">อีเมล: info@golfmaster168.com</a>
+        <a href="tel:0647926772" class="footer-contact-link" data-i18n="footer_phone">โทร: 0647926772</a>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/GolfMaster168" data-app-url="fb://page/100063949733071" class="smart-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/golfmaster168/" data-app-url="instagram://user?username=golfmaster168" class="smart-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/@golfmaster168" data-app-url="https://www.tiktok.com/@golfmaster168" class="smart-link" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+          <a href="https://www.youtube.com/@GolfMaster168" data-app-url="youtube://www.youtube.com/@GolfMaster168" class="smart-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+          <a href="https://line.me/R/ti/p/@golfmaster168" data-app-url="https://line.me/R/ti/p/@golfmaster168" class="smart-link" aria-label="Line" target="_blank" rel="noopener noreferrer"><i class="fab fa-line"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copyright">&copy; 2025 Golf Master 168. สงวนลิขสิทธิ์.</p>
+      <div class="payment-methods">
+        <i class="fab fa-cc-visa" aria-label="Visa"></i>
+        <i class="fab fa-cc-mastercard" aria-label="Mastercard"></i>
+        <i class="fab fa-cc-amex" aria-label="American Express"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chat Button -->
+  <div class="floating-chat-container">
+    <div class="chat-submenu" id="chat-submenu">
+      <a href="https://line.me/R/ti/p/@golfmaster168" target="_blank" rel="noopener noreferrer" class="submenu-item line">
+        <i class="fab fa-line"></i>
+        <span>Line</span>
+      </a>
+      <a href="https://www.facebook.com/GolfMaster168" target="_blank" rel="noopener noreferrer" class="submenu-item facebook">
+        <i class="fab fa-facebook-f"></i>
+        <span>Facebook</span>
+      </a>
+    </div>
+    <button class="floating-chat-btn" id="floating-chat-btn" aria-label="แชทกับเรา"><img src="image/logo/logo-chat.png" alt="แชทกับเรา"></button>
+  </div>
+</body>
+</html>
